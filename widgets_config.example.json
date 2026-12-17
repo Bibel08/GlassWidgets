@@ -1,0 +1,57 @@
+{
+  "user_name": "USER",
+  "apps": [
+    {
+      "label": "Valorant",
+      "exe": "C:\\Riot Games\\Riot Client\\RiotClientServices.exe",
+      "args": "--launch-product=valorant --launch-patchline=live",
+      "fill": [150, 48, 62, 155],
+      "border": [255, 110, 128, 120]
+    },
+    {
+      "label": "League of Legends",
+      "exe": "C:\\Riot Games\\Riot Client\\RiotClientServices.exe",
+      "args": "--launch-product=league_of_legends --launch-patchline=live",
+      "fill": [48, 86, 156, 155],
+      "border": [110, 165, 255, 120]
+    },
+    {
+      "label": "Discord",
+      "exe": "%LOCALAPPDATA%\\Discord\\Update.exe",
+      "args": "--processStart Discord.exe",
+      "fill": [78, 84, 168, 155],
+      "border": [140, 148, 255, 120]
+    },
+    {
+      "label": "Terminal",
+      "exe": "wt.exe",
+      "args": "",
+      "fill": [78, 84, 168, 155],
+      "border": [255, 162, 92, 120]
+    },
+    {
+      "label": "Steam",
+      "exe": "C:\\Program Files (x86)\\Steam\\steam.exe",
+      "args": "",
+      "fill": [40, 96, 134, 155],
+      "border": [98, 182, 232, 120]
+    },
+    {
+      "label": "Brave",
+      "exe": "C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+      "args": "",
+      "fill": [152, 86, 40, 155],
+      "border": [86, 220, 178, 120]
+    }
+  ],
+  "quick_left": {
+    "label": "Paramètres",
+    "exe": "ms-settings:",
+    "args": ""
+  },
+  "quick_right": {
+    "label": "Fichiers",
+    "exe": "explorer.exe",
+    "args": ""
+  }
+}

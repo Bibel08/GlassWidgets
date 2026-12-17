@@ -1,0 +1,6 @@
+/target
+*.exe
+*.pdb
+*.log
+widgets_layout.json
+widgets_config.json
